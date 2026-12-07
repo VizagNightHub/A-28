@@ -1,8 +1,7 @@
 {
-  "name": "A-28 Salon Booking",
+  "name": "A-28 Salon Platform",
   "short_name": "A-28",
-  "description": "Hyperlocal 1 km salon discovery and free instant slot booking",
-  "start_url": "/user",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#F6F7FB",
   "theme_color": "#5B21B6",
