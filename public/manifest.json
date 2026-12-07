@@ -1,15 +1,20 @@
 {
-  "name": "A-28 Salon Platform",
-  "short_name": "A-28",
-  "start_url": "/",
+  "name": "A-28 User App",
+  "short_name": "A-28 User",
+  "start_url": "/user-app",
   "display": "standalone",
   "background_color": "#F6F7FB",
   "theme_color": "#5B21B6",
   "icons": [
     {
-      "src": "/favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
